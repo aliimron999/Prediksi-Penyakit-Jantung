@@ -14,7 +14,7 @@ Ikuti langkah-langkah di bawah ini untuk mengatur dan menjalankan aplikasi:
 ### 1. Buka Terminal / Command Prompt
 Arahkan direktori terminal ke folder tempat file `main.py` berada.
 ```bash
-cd "/Volumes/DATA1/TESIS/Data Mining/Chronic KIdney Disease dataset"
+cd "/Chronic KIdney Disease dataset"
 ```
 
 ### 2. Aktifkan Virtual Environment (Disarankan)
